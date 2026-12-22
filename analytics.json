@@ -3,15 +3,15 @@
   "appId": "com.fireappstudio.worldgeographyquiz",
   "stores": {
     "amazon": {
-      "enabled": false,
-      "sdkKey": "",
+      "enabled": true,
+      "sdkKey": "3ac6c087-7d37-4a8e-a061-1ac7b7e0af66",
       "crashes": true,
       "adRevenue": true,
       "sessions": true
     },
     "rustore": {
-      "enabled": false,
-      "sdkKey": "",
+      "enabled": true,
+      "sdkKey": "3ac6c087-7d37-4a8e-a061-1ac7b7e0af66",
       "crashes": true,
       "adRevenue": true,
       "sessions": true
