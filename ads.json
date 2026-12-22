@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "appId": "com.fireappstudio.worldgeographyquiz",
+  "stores": {
+    "amazon": {
+      "enabled": true,
+      "paid": false,
+      "expiresAt": 0,
+      "rounds": 3,
+      "seconds": 180,
+      "formats": {
+        "banner": {
+          "enabled": true,
+          "placements": [
+            "home",
+            "category"
+          ],
+          "unitId": ""
+        },
+        "native": {
+          "enabled": true,
+          "placements": [
+            "achievements"
+          ],
+          "unitId": ""
+        },
+        "interstitial": {
+          "enabled": true,
+          "placements": [
+            "betweenRounds"
+          ],
+          "unitId": ""
+        },
+        "rewarded": {
+          "enabled": true,
+          "placements": [
+            "hint",
+            "bonus"
+          ],
+          "unitId": ""
+        },
+        "appOpen": {
+          "enabled": false,
+          "placements": [
+            "launch"
+          ],
+          "unitId": ""
+        }
+      }
+    },
+    "rustore": {
+      "enabled": true,
+      "paid": false,
+      "expiresAt": 0,
+      "rounds": 3,
+      "seconds": 180,
+      "formats": {
+        "banner": {
+          "enabled": true,
+          "placements": [
+            "home",
+            "category"
+          ],
+          "unitId": ""
+        },
+        "native": {
+          "enabled": true,
+          "placements": [
+            "achievements"
+          ],
+          "unitId": ""
+        },
+        "interstitial": {
+          "enabled": true,
+          "placements": [
+            "betweenRounds"
+          ],
+          "unitId": ""
+        },
+        "rewarded": {
+          "enabled": true,
+          "placements": [
+            "hint",
+            "bonus"
+          ],
+          "unitId": ""
+        },
+        "appOpen": {
+          "enabled": false,
+          "placements": [
+            "launch"
+          ],
+          "unitId": ""
+        }
+      }
+    }
+  }
+}

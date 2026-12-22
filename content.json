@@ -1,0 +1,1977 @@
+{
+  "schema": 1,
+  "appId": "com.fireappstudio.worldgeographyquiz",
+  "stores": [
+    "amazon",
+    "rustore"
+  ],
+  "branding": {
+    "name": "World Geography Quiz",
+    "headline": "Explore the world",
+    "icon": "Compass",
+    "lightPrimary": "#4148C5",
+    "darkPrimary": "#B7BFFF"
+  },
+  "progression": {
+    "stages": 5,
+    "questions": 10,
+    "passPercent": 70,
+    "secondStar": 90,
+    "thirdStar": 100,
+    "xpPerCorrect": 10,
+    "firstPassBonus": 30,
+    "dailyBonus": 50,
+    "rewardBonus": 25
+  },
+  "categories": [
+    {
+      "id": "countries",
+      "title": "Countries",
+      "subtitle": "Borders, landscapes and world facts",
+      "icon": "peaks",
+      "stages": [
+        {
+          "name": "Trailhead",
+          "questions": [
+            {
+              "id": "country_01",
+              "prompt": "Which country has the largest total land area in the world?",
+              "options": [
+                "Russia",
+                "Canada",
+                "China",
+                "United States"
+              ],
+              "correctIndex": 0,
+              "explanation": "Russia covers over 17 million square kilometers across Europe and Asia."
+            },
+            {
+              "id": "country_02",
+              "prompt": "Which country is home to the Amazon Rainforest's largest share?",
+              "options": [
+                "Peru",
+                "Colombia",
+                "Brazil",
+                "Venezuela"
+              ],
+              "correctIndex": 2,
+              "explanation": "Roughly 60% of the Amazon Rainforest lies within Brazil."
+            },
+            {
+              "id": "country_03",
+              "prompt": "Which African country is the most populous?",
+              "options": [
+                "Egypt",
+                "Ethiopia",
+                "South Africa",
+                "Nigeria"
+              ],
+              "correctIndex": 3,
+              "explanation": "Nigeria has the largest population in Africa, with over 220 million people."
+            },
+            {
+              "id": "country_04",
+              "prompt": "Which country is both the smallest in area and population?",
+              "options": [
+                "Monaco",
+                "Vatican City",
+                "San Marino",
+                "Nauru"
+              ],
+              "correctIndex": 1,
+              "explanation": "Vatican City covers about 0.49 square kilometers inside Rome."
+            },
+            {
+              "id": "country_05",
+              "prompt": "Which country has the most natural lakes in the world?",
+              "options": [
+                "Finland",
+                "Sweden",
+                "Canada",
+                "Russia"
+              ],
+              "correctIndex": 2,
+              "explanation": "Canada contains more lakes than the rest of the world combined."
+            },
+            {
+              "id": "country_06",
+              "prompt": "Which country lies on both the Equator and the Tropic of Capricorn?",
+              "options": [
+                "Brazil",
+                "Kenya",
+                "Indonesia",
+                "Australia"
+              ],
+              "correctIndex": 0,
+              "explanation": "Brazil is the only country crossed by both the Equator and the Tropic of Capricorn."
+            },
+            {
+              "id": "country_07",
+              "prompt": "Which country is known as the Land of the Rising Sun?",
+              "options": [
+                "South Korea",
+                "Thailand",
+                "Japan",
+                "Philippines"
+              ],
+              "correctIndex": 2,
+              "explanation": "Japan's name in Japanese, Nippon, means origin of the sun."
+            },
+            {
+              "id": "country_08",
+              "prompt": "Which European country is completely landlocked by Italy?",
+              "options": [
+                "Andorra",
+                "San Marino",
+                "Liechtenstein",
+                "Luxembourg"
+              ],
+              "correctIndex": 1,
+              "explanation": "San Marino is an enclave surrounded by central Italy."
+            },
+            {
+              "id": "country_09",
+              "prompt": "Which country has the longest coastline in the world?",
+              "options": [
+                "Australia",
+                "Indonesia",
+                "Russia",
+                "Canada"
+              ],
+              "correctIndex": 3,
+              "explanation": "Canada's coastline stretches over 202,000 kilometers including its islands."
+            },
+            {
+              "id": "country_10",
+              "prompt": "Which country is located on the Horn of Africa?",
+              "options": [
+                "Ghana",
+                "Somalia",
+                "Namibia",
+                "Senegal"
+              ],
+              "correctIndex": 1,
+              "explanation": "Somalia forms the easternmost peninsula of Africa, known as the Horn of Africa."
+            }
+          ]
+        },
+        {
+          "name": "Crossroads",
+          "questions": [
+            {
+              "id": "country_11",
+              "prompt": "Which country contains the ancient city of Petra?",
+              "options": [
+                "Jordan",
+                "Syria",
+                "Lebanon",
+                "Iraq"
+              ],
+              "correctIndex": 0,
+              "explanation": "Petra is a rock-cut archaeological city in southern Jordan."
+            },
+            {
+              "id": "country_12",
+              "prompt": "Which South American country is landlocked?",
+              "options": [
+                "Ecuador",
+                "Uruguay",
+                "Bolivia",
+                "Chile"
+              ],
+              "correctIndex": 2,
+              "explanation": "Bolivia and Paraguay are the only two landlocked countries in South America."
+            },
+            {
+              "id": "country_13",
+              "prompt": "Which country is split between Europe and Asia by the Bosphorus Strait?",
+              "options": [
+                "Greece",
+                "Turkey",
+                "Bulgaria",
+                "Romania"
+              ],
+              "correctIndex": 1,
+              "explanation": "The Bosphorus divides Istanbul and separates European and Asian Turkey."
+            },
+            {
+              "id": "country_14",
+              "prompt": "Which country is the world's largest island nation?",
+              "options": [
+                "Philippines",
+                "Japan",
+                "Indonesia",
+                "Madagascar"
+              ],
+              "correctIndex": 2,
+              "explanation": "Indonesia spans more than 17,000 islands across Southeast Asia."
+            },
+            {
+              "id": "country_15",
+              "prompt": "Which country is home to Mount Kilimanjaro?",
+              "options": [
+                "Kenya",
+                "Uganda",
+                "Tanzania",
+                "Ethiopia"
+              ],
+              "correctIndex": 2,
+              "explanation": "Mount Kilimanjaro, Africa's highest peak, stands in northeastern Tanzania."
+            },
+            {
+              "id": "country_16",
+              "prompt": "Which country borders both the Atlantic and Indian Oceans?",
+              "options": [
+                "Mozambique",
+                "South Africa",
+                "Namibia",
+                "Tanzania"
+              ],
+              "correctIndex": 1,
+              "explanation": "South Africa sits at the southern tip of Africa where both oceans meet."
+            },
+            {
+              "id": "country_17",
+              "prompt": "Which country is famous for its fjords and midnight sun in Europe?",
+              "options": [
+                "Norway",
+                "Denmark",
+                "Ireland",
+                "Portugal"
+              ],
+              "correctIndex": 0,
+              "explanation": "Norway's deeply carved coastline and Arctic latitude create famous fjords."
+            },
+            {
+              "id": "country_18",
+              "prompt": "Which Asian country is completely landlocked between Russia and China?",
+              "options": [
+                "Kazakhstan",
+                "Mongolia",
+                "Nepal",
+                "Bhutan"
+              ],
+              "correctIndex": 1,
+              "explanation": "Mongolia borders only Russia to the north and China to the south."
+            },
+            {
+              "id": "country_19",
+              "prompt": "Which country contains the Atacama Desert, the driest non-polar desert?",
+              "options": [
+                "Peru",
+                "Argentina",
+                "Chile",
+                "Bolivia"
+              ],
+              "correctIndex": 2,
+              "explanation": "The Atacama Desert stretches along northern Chile west of the Andes."
+            },
+            {
+              "id": "country_20",
+              "prompt": "Which country has the most neighboring countries sharing a land border?",
+              "options": [
+                "Brazil",
+                "China",
+                "Germany",
+                "India"
+              ],
+              "correctIndex": 1,
+              "explanation": "China shares land borders with 14 sovereign nations, tied with Russia."
+            }
+          ]
+        },
+        {
+          "name": "Highlands",
+          "questions": [
+            {
+              "id": "country_21",
+              "prompt": "Which country is home to the Great Barrier Reef?",
+              "options": [
+                "New Zealand",
+                "Fiji",
+                "Australia",
+                "Indonesia"
+              ],
+              "correctIndex": 2,
+              "explanation": "The Great Barrier Reef lies off the northeast coast of Queensland, Australia."
+            },
+            {
+              "id": "country_22",
+              "prompt": "Which country lies directly south of Spain across the Strait of Gibraltar?",
+              "options": [
+                "Algeria",
+                "Tunisia",
+                "Morocco",
+                "Egypt"
+              ],
+              "correctIndex": 2,
+              "explanation": "Morocco is separated from Spain by the narrow Strait of Gibraltar."
+            },
+            {
+              "id": "country_23",
+              "prompt": "Which country has the highest average elevation in the world?",
+              "options": [
+                "Switzerland",
+                "Bhutan",
+                "Bolivia",
+                "Peru"
+              ],
+              "correctIndex": 1,
+              "explanation": "Bhutan sits high in the eastern Himalayas with an average elevation above 3,200 meters."
+            },
+            {
+              "id": "country_24",
+              "prompt": "Which country is known as the Emerald Isle?",
+              "options": [
+                "Iceland",
+                "Ireland",
+                "New Zealand",
+                "Sri Lanka"
+              ],
+              "correctIndex": 1,
+              "explanation": "Ireland earned this nickname for its lush green landscape."
+            },
+            {
+              "id": "country_25",
+              "prompt": "Which country is the only one that spans all four hemispheres?",
+              "options": [
+                "France",
+                "Kiribati",
+                "United States",
+                "Brazil"
+              ],
+              "correctIndex": 1,
+              "explanation": "Kiribati's islands lie across both the Equator and the 180th meridian."
+            },
+            {
+              "id": "country_26",
+              "prompt": "Which country is home to Machu Picchu?",
+              "options": [
+                "Chile",
+                "Colombia",
+                "Ecuador",
+                "Peru"
+              ],
+              "correctIndex": 3,
+              "explanation": "Machu Picchu sits in the Andes Mountains of southern Peru."
+            },
+            {
+              "id": "country_27",
+              "prompt": "Which country occupies the western two-thirds of the Iberian Peninsula?",
+              "options": [
+                "Portugal",
+                "Spain",
+                "France",
+                "Andorra"
+              ],
+              "correctIndex": 1,
+              "explanation": "Spain covers most of the Iberian Peninsula, with Portugal on the west coast."
+            },
+            {
+              "id": "country_28",
+              "prompt": "Which country contains the Great Pyramids of Giza?",
+              "options": [
+                "Sudan",
+                "Egypt",
+                "Libya",
+                "Jordan"
+              ],
+              "correctIndex": 1,
+              "explanation": "The Giza pyramid complex stands on the outskirts of Cairo, Egypt."
+            },
+            {
+              "id": "country_29",
+              "prompt": "Which country is home to the Serengeti National Park?",
+              "options": [
+                "Botswana",
+                "Tanzania",
+                "Zimbabwe",
+                "Zambia"
+              ],
+              "correctIndex": 1,
+              "explanation": "The Serengeti spans northern Tanzania and is famous for its wildlife migration."
+            },
+            {
+              "id": "country_30",
+              "prompt": "Which country is located on the island of Hispaniola with the Dominican Republic?",
+              "options": [
+                "Cuba",
+                "Jamaica",
+                "Haiti",
+                "Puerto Rico"
+              ],
+              "correctIndex": 2,
+              "explanation": "Haiti occupies the western third of Hispaniola in the Caribbean."
+            }
+          ]
+        },
+        {
+          "name": "Base camp",
+          "questions": [
+            {
+              "id": "country_31",
+              "prompt": "Which country has the most time zones when counting overseas territories?",
+              "options": [
+                "Russia",
+                "United States",
+                "France",
+                "Australia"
+              ],
+              "correctIndex": 2,
+              "explanation": "France spans 12 time zones because of its overseas departments and territories."
+            },
+            {
+              "id": "country_32",
+              "prompt": "Which country is the largest producer of coffee in the world?",
+              "options": [
+                "Colombia",
+                "Vietnam",
+                "Ethiopia",
+                "Brazil"
+              ],
+              "correctIndex": 3,
+              "explanation": "Brazil has been the world's top coffee producer for over a century."
+            },
+            {
+              "id": "country_33",
+              "prompt": "Which country lies between India and China in the Himalayas and is known for Gross National Happiness?",
+              "options": [
+                "Nepal",
+                "Bhutan",
+                "Tibet",
+                "Myanmar"
+              ],
+              "correctIndex": 1,
+              "explanation": "Bhutan famously measures national progress using Gross National Happiness."
+            },
+            {
+              "id": "country_34",
+              "prompt": "Which country is separated from mainland Southeast Asia by the Strait of Malacca?",
+              "options": [
+                "Vietnam",
+                "Cambodia",
+                "Indonesia",
+                "Laos"
+              ],
+              "correctIndex": 2,
+              "explanation": "Indonesia's island of Sumatra lies across the Strait of Malacca from Malaysia."
+            },
+            {
+              "id": "country_35",
+              "prompt": "Which country is home to the Sahara's Tibesti Mountains?",
+              "options": [
+                "Chad",
+                "Niger",
+                "Algeria",
+                "Morocco"
+              ],
+              "correctIndex": 0,
+              "explanation": "The Tibesti Mountains rise in northern Chad near the Libyan border."
+            },
+            {
+              "id": "country_36",
+              "prompt": "Which country is the smallest sovereign nation in South America?",
+              "options": [
+                "Uruguay",
+                "Guyana",
+                "Suriname",
+                "Ecuador"
+              ],
+              "correctIndex": 2,
+              "explanation": "Suriname is the smallest independent country on the South American continent."
+            },
+            {
+              "id": "country_37",
+              "prompt": "Which country is famous for the Angkor Wat temple complex?",
+              "options": [
+                "Thailand",
+                "Laos",
+                "Vietnam",
+                "Cambodia"
+              ],
+              "correctIndex": 3,
+              "explanation": "Angkor Wat is located near Siem Reap in northern Cambodia."
+            },
+            {
+              "id": "country_38",
+              "prompt": "Which country lies on the Adriatic Sea directly across from Italy?",
+              "options": [
+                "Croatia",
+                "Romania",
+                "Hungary",
+                "Bulgaria"
+              ],
+              "correctIndex": 0,
+              "explanation": "Croatia's long Dalmatian coast faces Italy across the Adriatic Sea."
+            },
+            {
+              "id": "country_39",
+              "prompt": "Which country is home to the world's tallest waterfall, Angel Falls?",
+              "options": [
+                "Brazil",
+                "Colombia",
+                "Venezuela",
+                "Guyana"
+              ],
+              "correctIndex": 2,
+              "explanation": "Angel Falls plunges 979 meters in Canaima National Park, Venezuela."
+            },
+            {
+              "id": "country_40",
+              "prompt": "Which country has the largest population in Europe (excluding Russia)?",
+              "options": [
+                "France",
+                "United Kingdom",
+                "Italy",
+                "Germany"
+              ],
+              "correctIndex": 3,
+              "explanation": "Germany is the most populous country located entirely within Europe."
+            }
+          ]
+        },
+        {
+          "name": "Summit",
+          "questions": [
+            {
+              "id": "country_41",
+              "prompt": "Which country is located entirely within the southern hemisphere and consists of two main islands?",
+              "options": [
+                "Madagascar",
+                "New Zealand",
+                "Sri Lanka",
+                "Iceland"
+              ],
+              "correctIndex": 1,
+              "explanation": "New Zealand comprises the North Island and South Island in the southwest Pacific."
+            },
+            {
+              "id": "country_42",
+              "prompt": "Which country shares the world's longest international land border with the United States?",
+              "options": [
+                "Mexico",
+                "Canada",
+                "Russia",
+                "Cuba"
+              ],
+              "correctIndex": 1,
+              "explanation": "The Canada–United States border stretches nearly 8,891 kilometers."
+            },
+            {
+              "id": "country_43",
+              "prompt": "Which country is the world's largest landlocked country by area?",
+              "options": [
+                "Mongolia",
+                "Chad",
+                "Kazakhstan",
+                "Bolivia"
+              ],
+              "correctIndex": 2,
+              "explanation": "Kazakhstan in Central Asia covers over 2.7 million square kilometers."
+            },
+            {
+              "id": "country_44",
+              "prompt": "Which country is home to the historic city of Timbuktu?",
+              "options": [
+                "Mali",
+                "Niger",
+                "Mauritania",
+                "Senegal"
+              ],
+              "correctIndex": 0,
+              "explanation": "Timbuktu sits near the Niger River in central Mali."
+            },
+            {
+              "id": "country_45",
+              "prompt": "Which country is famous for its canals, windmills, and reclaimed polders?",
+              "options": [
+                "Belgium",
+                "Denmark",
+                "Netherlands",
+                "Sweden"
+              ],
+              "correctIndex": 2,
+              "explanation": "A large portion of the Netherlands lies below sea level behind dikes and polders."
+            },
+            {
+              "id": "country_46",
+              "prompt": "Which country contains the Danube Delta where the river meets the Black Sea?",
+              "options": [
+                "Hungary",
+                "Serbia",
+                "Romania",
+                "Austria"
+              ],
+              "correctIndex": 2,
+              "explanation": "The Danube Delta lies mainly in eastern Romania."
+            },
+            {
+              "id": "country_47",
+              "prompt": "Which country is the only Portuguese-speaking nation in South America?",
+              "options": [
+                "Argentina",
+                "Brazil",
+                "Chile",
+                "Uruguay"
+              ],
+              "correctIndex": 1,
+              "explanation": "Brazil's official language is Portuguese due to colonial history."
+            },
+            {
+              "id": "country_48",
+              "prompt": "Which country is located directly north of Germany on the Jutland Peninsula?",
+              "options": [
+                "Norway",
+                "Sweden",
+                "Denmark",
+                "Netherlands"
+              ],
+              "correctIndex": 2,
+              "explanation": "Denmark occupies the Jutland Peninsula and nearby Baltic islands."
+            },
+            {
+              "id": "country_49",
+              "prompt": "Which country is home to the Galápagos Islands?",
+              "options": [
+                "Peru",
+                "Colombia",
+                "Costa Rica",
+                "Ecuador"
+              ],
+              "correctIndex": 3,
+              "explanation": "The Galápagos Islands lie about 1,000 km west of mainland Ecuador."
+            },
+            {
+              "id": "country_50",
+              "prompt": "Which island country lies just south of India across the Palk Strait?",
+              "options": [
+                "Maldives",
+                "Sri Lanka",
+                "Mauritius",
+                "Singapore"
+              ],
+              "correctIndex": 1,
+              "explanation": "Sri Lanka is separated from southeastern India by the Palk Strait."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capitals",
+      "title": "Capitals",
+      "subtitle": "Match each nation to its capital",
+      "icon": "skyline",
+      "stages": [
+        {
+          "name": "Trailhead",
+          "questions": [
+            {
+              "id": "capital_01",
+              "prompt": "What is the capital of France?",
+              "options": [
+                "Paris",
+                "Lyon",
+                "Marseille",
+                "Nice"
+              ],
+              "correctIndex": 0,
+              "explanation": "Paris is the capital city of France."
+            },
+            {
+              "id": "capital_02",
+              "prompt": "What is the capital of Japan?",
+              "options": [
+                "Tokyo",
+                "Kyoto",
+                "Osaka",
+                "Yokohama"
+              ],
+              "correctIndex": 0,
+              "explanation": "Tokyo is the capital city of Japan."
+            },
+            {
+              "id": "capital_03",
+              "prompt": "What is the capital of Brazil?",
+              "options": [
+                "Brasília",
+                "Rio de Janeiro",
+                "São Paulo",
+                "Salvador"
+              ],
+              "correctIndex": 0,
+              "explanation": "Brasília replaced Rio de Janeiro as Brazil's purpose-built capital in 1960."
+            },
+            {
+              "id": "capital_04",
+              "prompt": "What is the capital of Australia?",
+              "options": [
+                "Canberra",
+                "Sydney",
+                "Melbourne",
+                "Brisbane"
+              ],
+              "correctIndex": 0,
+              "explanation": "Canberra was chosen as a compromise between rival cities Sydney and Melbourne."
+            },
+            {
+              "id": "capital_05",
+              "prompt": "What is the capital of Canada?",
+              "options": [
+                "Ottawa",
+                "Toronto",
+                "Vancouver",
+                "Montreal"
+              ],
+              "correctIndex": 0,
+              "explanation": "Ottawa sits in Ontario right across the river from Quebec."
+            },
+            {
+              "id": "capital_06",
+              "prompt": "What is the capital of Germany?",
+              "options": [
+                "Berlin",
+                "Munich",
+                "Hamburg",
+                "Frankfurt"
+              ],
+              "correctIndex": 0,
+              "explanation": "Berlin is the capital city of Germany."
+            },
+            {
+              "id": "capital_07",
+              "prompt": "What is the capital of Italy?",
+              "options": [
+                "Rome",
+                "Milan",
+                "Venice",
+                "Naples"
+              ],
+              "correctIndex": 0,
+              "explanation": "Rome is the capital city of Italy."
+            },
+            {
+              "id": "capital_08",
+              "prompt": "What is the capital of Spain?",
+              "options": [
+                "Madrid",
+                "Barcelona",
+                "Seville",
+                "Valencia"
+              ],
+              "correctIndex": 0,
+              "explanation": "Madrid is the capital city of Spain."
+            },
+            {
+              "id": "capital_09",
+              "prompt": "What is the capital of United Kingdom?",
+              "options": [
+                "London",
+                "Edinburgh",
+                "Manchester",
+                "Birmingham"
+              ],
+              "correctIndex": 0,
+              "explanation": "London is the capital city of United Kingdom."
+            },
+            {
+              "id": "capital_10",
+              "prompt": "What is the capital of Egypt?",
+              "options": [
+                "Cairo",
+                "Alexandria",
+                "Luxor",
+                "Giza"
+              ],
+              "correctIndex": 0,
+              "explanation": "Cairo is the capital city of Egypt."
+            }
+          ]
+        },
+        {
+          "name": "Crossroads",
+          "questions": [
+            {
+              "id": "capital_11",
+              "prompt": "What is the capital of India?",
+              "options": [
+                "New Delhi",
+                "Mumbai",
+                "Kolkata",
+                "Bengaluru"
+              ],
+              "correctIndex": 0,
+              "explanation": "New Delhi is the capital city of India."
+            },
+            {
+              "id": "capital_12",
+              "prompt": "What is the capital of China?",
+              "options": [
+                "Beijing",
+                "Shanghai",
+                "Guangzhou",
+                "Shenzhen"
+              ],
+              "correctIndex": 0,
+              "explanation": "Beijing is the capital city of China."
+            },
+            {
+              "id": "capital_13",
+              "prompt": "What is the capital of South Korea?",
+              "options": [
+                "Seoul",
+                "Busan",
+                "Incheon",
+                "Daegu"
+              ],
+              "correctIndex": 0,
+              "explanation": "Seoul is the capital city of South Korea."
+            },
+            {
+              "id": "capital_14",
+              "prompt": "What is the capital of Mexico?",
+              "options": [
+                "Mexico City",
+                "Guadalajara",
+                "Monterrey",
+                "Cancún"
+              ],
+              "correctIndex": 0,
+              "explanation": "Mexico City is the capital city of Mexico."
+            },
+            {
+              "id": "capital_15",
+              "prompt": "What is the capital of Argentina?",
+              "options": [
+                "Buenos Aires",
+                "Córdoba",
+                "Rosario",
+                "Mendoza"
+              ],
+              "correctIndex": 0,
+              "explanation": "Buenos Aires is the capital city of Argentina."
+            },
+            {
+              "id": "capital_16",
+              "prompt": "What is the capital of Turkey?",
+              "options": [
+                "Ankara",
+                "Istanbul",
+                "Izmir",
+                "Antalya"
+              ],
+              "correctIndex": 0,
+              "explanation": "Ankara became the capital of modern Turkey in 1923."
+            },
+            {
+              "id": "capital_17",
+              "prompt": "What is the capital of Russia?",
+              "options": [
+                "Moscow",
+                "Saint Petersburg",
+                "Novosibirsk",
+                "Kazan"
+              ],
+              "correctIndex": 0,
+              "explanation": "Moscow is the capital city of Russia."
+            },
+            {
+              "id": "capital_18",
+              "prompt": "What is the capital of Nigeria?",
+              "options": [
+                "Abuja",
+                "Lagos",
+                "Kano",
+                "Ibadan"
+              ],
+              "correctIndex": 0,
+              "explanation": "Abuja officially replaced Lagos as Nigeria's capital in 1991."
+            },
+            {
+              "id": "capital_19",
+              "prompt": "What is the capital of Kenya?",
+              "options": [
+                "Nairobi",
+                "Mombasa",
+                "Kisumu",
+                "Nakuru"
+              ],
+              "correctIndex": 0,
+              "explanation": "Nairobi is the capital city of Kenya."
+            },
+            {
+              "id": "capital_20",
+              "prompt": "What is the capital of Morocco?",
+              "options": [
+                "Rabat",
+                "Casablanca",
+                "Marrakesh",
+                "Fez"
+              ],
+              "correctIndex": 0,
+              "explanation": "Rabat is the political capital, while Casablanca is Morocco's largest city."
+            }
+          ]
+        },
+        {
+          "name": "Highlands",
+          "questions": [
+            {
+              "id": "capital_21",
+              "prompt": "What is the capital of Sweden?",
+              "options": [
+                "Stockholm",
+                "Gothenburg",
+                "Malmö",
+                "Uppsala"
+              ],
+              "correctIndex": 0,
+              "explanation": "Stockholm is the capital city of Sweden."
+            },
+            {
+              "id": "capital_22",
+              "prompt": "What is the capital of Norway?",
+              "options": [
+                "Oslo",
+                "Bergen",
+                "Trondheim",
+                "Stavanger"
+              ],
+              "correctIndex": 0,
+              "explanation": "Oslo is the capital city of Norway."
+            },
+            {
+              "id": "capital_23",
+              "prompt": "What is the capital of Finland?",
+              "options": [
+                "Helsinki",
+                "Tampere",
+                "Turku",
+                "Espoo"
+              ],
+              "correctIndex": 0,
+              "explanation": "Helsinki is the capital city of Finland."
+            },
+            {
+              "id": "capital_24",
+              "prompt": "What is the capital of Denmark?",
+              "options": [
+                "Copenhagen",
+                "Aarhus",
+                "Odense",
+                "Aalborg"
+              ],
+              "correctIndex": 0,
+              "explanation": "Copenhagen is the capital city of Denmark."
+            },
+            {
+              "id": "capital_25",
+              "prompt": "What is the capital of Poland?",
+              "options": [
+                "Warsaw",
+                "Kraków",
+                "Gdańsk",
+                "Wrocław"
+              ],
+              "correctIndex": 0,
+              "explanation": "Warsaw is the capital city of Poland."
+            },
+            {
+              "id": "capital_26",
+              "prompt": "What is the capital of Portugal?",
+              "options": [
+                "Lisbon",
+                "Porto",
+                "Coimbra",
+                "Faro"
+              ],
+              "correctIndex": 0,
+              "explanation": "Lisbon is the capital city of Portugal."
+            },
+            {
+              "id": "capital_27",
+              "prompt": "What is the capital of Greece?",
+              "options": [
+                "Athens",
+                "Thessaloniki",
+                "Patras",
+                "Heraklion"
+              ],
+              "correctIndex": 0,
+              "explanation": "Athens is the capital city of Greece."
+            },
+            {
+              "id": "capital_28",
+              "prompt": "What is the capital of Netherlands?",
+              "options": [
+                "Amsterdam",
+                "Rotterdam",
+                "The Hague",
+                "Utrecht"
+              ],
+              "correctIndex": 0,
+              "explanation": "Amsterdam is the constitutional capital, though the government sits in The Hague."
+            },
+            {
+              "id": "capital_29",
+              "prompt": "What is the capital of Belgium?",
+              "options": [
+                "Brussels",
+                "Antwerp",
+                "Ghent",
+                "Bruges"
+              ],
+              "correctIndex": 0,
+              "explanation": "Brussels is the capital city of Belgium."
+            },
+            {
+              "id": "capital_30",
+              "prompt": "What is the capital of Switzerland?",
+              "options": [
+                "Bern",
+                "Zurich",
+                "Geneva",
+                "Basel"
+              ],
+              "correctIndex": 0,
+              "explanation": "Bern serves as the de facto capital (federal city) of Switzerland."
+            }
+          ]
+        },
+        {
+          "name": "Base camp",
+          "questions": [
+            {
+              "id": "capital_31",
+              "prompt": "What is the capital of Austria?",
+              "options": [
+                "Vienna",
+                "Salzburg",
+                "Innsbruck",
+                "Graz"
+              ],
+              "correctIndex": 0,
+              "explanation": "Vienna is the capital city of Austria."
+            },
+            {
+              "id": "capital_32",
+              "prompt": "What is the capital of Czechia?",
+              "options": [
+                "Prague",
+                "Brno",
+                "Ostrava",
+                "Plzeň"
+              ],
+              "correctIndex": 0,
+              "explanation": "Prague is the capital city of Czechia."
+            },
+            {
+              "id": "capital_33",
+              "prompt": "What is the capital of Hungary?",
+              "options": [
+                "Budapest",
+                "Debrecen",
+                "Szeged",
+                "Pécs"
+              ],
+              "correctIndex": 0,
+              "explanation": "Budapest is the capital city of Hungary."
+            },
+            {
+              "id": "capital_34",
+              "prompt": "What is the capital of Romania?",
+              "options": [
+                "Bucharest",
+                "Cluj-Napoca",
+                "Timișoara",
+                "Iași"
+              ],
+              "correctIndex": 0,
+              "explanation": "Bucharest is the capital city of Romania."
+            },
+            {
+              "id": "capital_35",
+              "prompt": "What is the capital of Ukraine?",
+              "options": [
+                "Kyiv",
+                "Lviv",
+                "Odesa",
+                "Kharkiv"
+              ],
+              "correctIndex": 0,
+              "explanation": "Kyiv is the capital city of Ukraine."
+            },
+            {
+              "id": "capital_36",
+              "prompt": "What is the capital of Thailand?",
+              "options": [
+                "Bangkok",
+                "Chiang Mai",
+                "Phuket",
+                "Pattaya"
+              ],
+              "correctIndex": 0,
+              "explanation": "Bangkok is the capital city of Thailand."
+            },
+            {
+              "id": "capital_37",
+              "prompt": "What is the capital of Vietnam?",
+              "options": [
+                "Hanoi",
+                "Ho Chi Minh City",
+                "Da Nang",
+                "Huế"
+              ],
+              "correctIndex": 0,
+              "explanation": "Hanoi is the capital city of Vietnam."
+            },
+            {
+              "id": "capital_38",
+              "prompt": "What is the capital of Indonesia?",
+              "options": [
+                "Jakarta",
+                "Surabaya",
+                "Bandung",
+                "Denpasar"
+              ],
+              "correctIndex": 0,
+              "explanation": "Jakarta is the capital city of Indonesia."
+            },
+            {
+              "id": "capital_39",
+              "prompt": "What is the capital of Philippines?",
+              "options": [
+                "Manila",
+                "Cebu City",
+                "Davao City",
+                "Quezon City"
+              ],
+              "correctIndex": 0,
+              "explanation": "Manila is the capital city of Philippines."
+            },
+            {
+              "id": "capital_40",
+              "prompt": "What is the capital of Pakistan?",
+              "options": [
+                "Islamabad",
+                "Karachi",
+                "Lahore",
+                "Peshawar"
+              ],
+              "correctIndex": 0,
+              "explanation": "Islamabad is the capital city of Pakistan."
+            }
+          ]
+        },
+        {
+          "name": "Summit",
+          "questions": [
+            {
+              "id": "capital_41",
+              "prompt": "What is the capital of Saudi Arabia?",
+              "options": [
+                "Riyadh",
+                "Jeddah",
+                "Mecca",
+                "Dammam"
+              ],
+              "correctIndex": 0,
+              "explanation": "Riyadh is the capital city of Saudi Arabia."
+            },
+            {
+              "id": "capital_42",
+              "prompt": "What is the capital of United Arab Emirates?",
+              "options": [
+                "Abu Dhabi",
+                "Dubai",
+                "Sharjah",
+                "Ajman"
+              ],
+              "correctIndex": 0,
+              "explanation": "Abu Dhabi is the federal capital and largest emirate of the UAE."
+            },
+            {
+              "id": "capital_43",
+              "prompt": "What is the capital of New Zealand?",
+              "options": [
+                "Wellington",
+                "Auckland",
+                "Christchurch",
+                "Queenstown"
+              ],
+              "correctIndex": 0,
+              "explanation": "Wellington is the world's southernmost capital of a sovereign state."
+            },
+            {
+              "id": "capital_44",
+              "prompt": "What is the capital of Colombia?",
+              "options": [
+                "Bogotá",
+                "Medellín",
+                "Cali",
+                "Cartagena"
+              ],
+              "correctIndex": 0,
+              "explanation": "Bogotá is the capital city of Colombia."
+            },
+            {
+              "id": "capital_45",
+              "prompt": "What is the capital of Peru?",
+              "options": [
+                "Lima",
+                "Cusco",
+                "Arequipa",
+                "Trujillo"
+              ],
+              "correctIndex": 0,
+              "explanation": "Lima is the capital city of Peru."
+            },
+            {
+              "id": "capital_46",
+              "prompt": "What is the capital of Chile?",
+              "options": [
+                "Santiago",
+                "Valparaíso",
+                "Concepción",
+                "Antofagasta"
+              ],
+              "correctIndex": 0,
+              "explanation": "Santiago is the capital city of Chile."
+            },
+            {
+              "id": "capital_47",
+              "prompt": "What is the capital of Ethiopia?",
+              "options": [
+                "Addis Ababa",
+                "Gondar",
+                "Hawassa",
+                "Mekelle"
+              ],
+              "correctIndex": 0,
+              "explanation": "Addis Ababa is the capital city of Ethiopia."
+            },
+            {
+              "id": "capital_48",
+              "prompt": "What is the capital of Ghana?",
+              "options": [
+                "Accra",
+                "Kumasi",
+                "Tamale",
+                "Takoradi"
+              ],
+              "correctIndex": 0,
+              "explanation": "Accra is the capital city of Ghana."
+            },
+            {
+              "id": "capital_49",
+              "prompt": "What is the capital of Ireland?",
+              "options": [
+                "Dublin",
+                "Cork",
+                "Galway",
+                "Limerick"
+              ],
+              "correctIndex": 0,
+              "explanation": "Dublin is the capital city of Ireland."
+            },
+            {
+              "id": "capital_50",
+              "prompt": "What is the capital of Iceland?",
+              "options": [
+                "Reykjavik",
+                "Akureyri",
+                "Kópavogur",
+                "Selfoss"
+              ],
+              "correctIndex": 0,
+              "explanation": "Reykjavik is the capital city of Iceland."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flags",
+      "title": "Flags",
+      "subtitle": "Recognize colors and emblems",
+      "icon": "pennants",
+      "stages": [
+        {
+          "name": "Trailhead",
+          "questions": [
+            {
+              "id": "flag_01",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "France",
+                "Netherlands",
+                "Luxembourg",
+                "Italy"
+              ],
+              "correctIndex": 0,
+              "explanation": "France: Vertical tricolor of blue, white, and red.",
+              "flagCode": "FR"
+            },
+            {
+              "id": "flag_02",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Germany",
+                "Belgium",
+                "Austria",
+                "Spain"
+              ],
+              "correctIndex": 0,
+              "explanation": "Germany: Horizontal tricolor of black, red, and gold.",
+              "flagCode": "DE"
+            },
+            {
+              "id": "flag_03",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Italy",
+                "Ireland",
+                "Mexico",
+                "Hungary"
+              ],
+              "correctIndex": 0,
+              "explanation": "Italy: Vertical tricolor of green, white, and red.",
+              "flagCode": "IT"
+            },
+            {
+              "id": "flag_04",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Japan",
+                "South Korea",
+                "Bangladesh",
+                "Palau"
+              ],
+              "correctIndex": 0,
+              "explanation": "Japan: A crimson sun disc centered on a white field.",
+              "flagCode": "JP"
+            },
+            {
+              "id": "flag_05",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Canada",
+                "Peru",
+                "Austria",
+                "Switzerland"
+              ],
+              "correctIndex": 0,
+              "explanation": "Canada: Red outer bars with a red maple leaf on white.",
+              "flagCode": "CA"
+            },
+            {
+              "id": "flag_06",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Brazil",
+                "Colombia",
+                "Jamaica",
+                "Nigeria"
+              ],
+              "correctIndex": 0,
+              "explanation": "Brazil: Green field with a yellow diamond and blue globe.",
+              "flagCode": "BR"
+            },
+            {
+              "id": "flag_07",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "United Kingdom",
+                "Australia",
+                "New Zealand",
+                "Iceland"
+              ],
+              "correctIndex": 0,
+              "explanation": "United Kingdom: The Union Jack combining crosses of England, Scotland, and Ireland.",
+              "flagCode": "GB"
+            },
+            {
+              "id": "flag_08",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "United States",
+                "Liberia",
+                "Malaysia",
+                "Chile"
+              ],
+              "correctIndex": 0,
+              "explanation": "United States: Thirteen red-and-white stripes with white stars on blue.",
+              "flagCode": "US"
+            },
+            {
+              "id": "flag_09",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Sweden",
+                "Finland",
+                "Norway",
+                "Ukraine"
+              ],
+              "correctIndex": 0,
+              "explanation": "Sweden: A yellow Nordic cross on a blue field.",
+              "flagCode": "SE"
+            },
+            {
+              "id": "flag_10",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Norway",
+                "Iceland",
+                "Denmark",
+                "Finland"
+              ],
+              "correctIndex": 0,
+              "explanation": "Norway: A blue Nordic cross outlined in white on red.",
+              "flagCode": "NO"
+            }
+          ]
+        },
+        {
+          "name": "Crossroads",
+          "questions": [
+            {
+              "id": "flag_11",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Finland",
+                "Sweden",
+                "Greece",
+                "Estonia"
+              ],
+              "correctIndex": 0,
+              "explanation": "Finland: A blue Nordic cross on a white field.",
+              "flagCode": "FI"
+            },
+            {
+              "id": "flag_12",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Denmark",
+                "Switzerland",
+                "Norway",
+                "Austria"
+              ],
+              "correctIndex": 0,
+              "explanation": "Denmark: A white Nordic cross on a red field.",
+              "flagCode": "DK"
+            },
+            {
+              "id": "flag_13",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Iceland",
+                "Norway",
+                "Finland",
+                "United Kingdom"
+              ],
+              "correctIndex": 0,
+              "explanation": "Iceland: A red Nordic cross outlined in white on blue.",
+              "flagCode": "IS"
+            },
+            {
+              "id": "flag_14",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Switzerland",
+                "Denmark",
+                "Poland",
+                "Georgia"
+              ],
+              "correctIndex": 0,
+              "explanation": "Switzerland: A square red flag with a bold white cross.",
+              "flagCode": "CH"
+            },
+            {
+              "id": "flag_15",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Poland",
+                "Indonesia",
+                "Monaco",
+                "Austria"
+              ],
+              "correctIndex": 0,
+              "explanation": "Poland: Two horizontal bands: white on top, red on bottom.",
+              "flagCode": "PL"
+            },
+            {
+              "id": "flag_16",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Indonesia",
+                "Poland",
+                "Singapore",
+                "Vietnam"
+              ],
+              "correctIndex": 0,
+              "explanation": "Indonesia: Two horizontal bands: red on top, white on bottom.",
+              "flagCode": "ID"
+            },
+            {
+              "id": "flag_17",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Ukraine",
+                "Sweden",
+                "Kazakhstan",
+                "Palau"
+              ],
+              "correctIndex": 0,
+              "explanation": "Ukraine: Blue sky over golden wheat fields.",
+              "flagCode": "UA"
+            },
+            {
+              "id": "flag_18",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Netherlands",
+                "France",
+                "Russia",
+                "Luxembourg"
+              ],
+              "correctIndex": 0,
+              "explanation": "Netherlands: Horizontal tricolor of red, white, and blue.",
+              "flagCode": "NL"
+            },
+            {
+              "id": "flag_19",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Russia",
+                "Netherlands",
+                "Serbia",
+                "Slovakia"
+              ],
+              "correctIndex": 0,
+              "explanation": "Russia: Horizontal tricolor of white, blue, and red.",
+              "flagCode": "RU"
+            },
+            {
+              "id": "flag_20",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Belgium",
+                "Germany",
+                "Romania",
+                "Chad"
+              ],
+              "correctIndex": 0,
+              "explanation": "Belgium: Vertical tricolor of black, yellow, and red.",
+              "flagCode": "BE"
+            }
+          ]
+        },
+        {
+          "name": "Highlands",
+          "questions": [
+            {
+              "id": "flag_21",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Ireland",
+                "Italy",
+                "Ivory Coast",
+                "India"
+              ],
+              "correctIndex": 0,
+              "explanation": "Ireland: Vertical tricolor of green, white, and orange.",
+              "flagCode": "IE"
+            },
+            {
+              "id": "flag_22",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Ivory Coast",
+                "Ireland",
+                "Niger",
+                "India"
+              ],
+              "correctIndex": 0,
+              "explanation": "Ivory Coast: Vertical tricolor of orange, white, and green.",
+              "flagCode": "CI"
+            },
+            {
+              "id": "flag_23",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Austria",
+                "Latvia",
+                "Canada",
+                "Peru"
+              ],
+              "correctIndex": 0,
+              "explanation": "Austria: Horizontal stripes of red, white, and red.",
+              "flagCode": "AT"
+            },
+            {
+              "id": "flag_24",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Hungary",
+                "Italy",
+                "Bulgaria",
+                "Iran"
+              ],
+              "correctIndex": 0,
+              "explanation": "Hungary: Horizontal tricolor of red, white, and green.",
+              "flagCode": "HU"
+            },
+            {
+              "id": "flag_25",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Bulgaria",
+                "Russia",
+                "Hungary",
+                "Estonia"
+              ],
+              "correctIndex": 0,
+              "explanation": "Bulgaria: Horizontal tricolor of white, green, and red.",
+              "flagCode": "BG"
+            },
+            {
+              "id": "flag_26",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Romania",
+                "Belgium",
+                "Colombia",
+                "Moldova"
+              ],
+              "correctIndex": 0,
+              "explanation": "Romania: Vertical tricolor of blue, yellow, and red.",
+              "flagCode": "RO"
+            },
+            {
+              "id": "flag_27",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Colombia",
+                "Ecuador",
+                "Venezuela",
+                "Romania"
+              ],
+              "correctIndex": 0,
+              "explanation": "Colombia: Yellow top half over equal blue and red stripes.",
+              "flagCode": "CO"
+            },
+            {
+              "id": "flag_28",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Nigeria",
+                "Pakistan",
+                "Ireland",
+                "Senegal"
+              ],
+              "correctIndex": 0,
+              "explanation": "Nigeria: Vertical stripes of green, white, and green.",
+              "flagCode": "NG"
+            },
+            {
+              "id": "flag_29",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Peru",
+                "Canada",
+                "Austria",
+                "Denmark"
+              ],
+              "correctIndex": 0,
+              "explanation": "Peru: Vertical stripes of red, white, and red.",
+              "flagCode": "PE"
+            },
+            {
+              "id": "flag_30",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Latvia",
+                "Austria",
+                "Poland",
+                "Bahrain"
+              ],
+              "correctIndex": 0,
+              "explanation": "Latvia: Dark red bands separated by a narrow white stripe.",
+              "flagCode": "LV"
+            }
+          ]
+        },
+        {
+          "name": "Base camp",
+          "questions": [
+            {
+              "id": "flag_31",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Estonia",
+                "Finland",
+                "Lithuania",
+                "Botswana"
+              ],
+              "correctIndex": 0,
+              "explanation": "Estonia: Horizontal tricolor of blue, black, and white.",
+              "flagCode": "EE"
+            },
+            {
+              "id": "flag_32",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Lithuania",
+                "Bulgaria",
+                "Bolivia",
+                "Ghana"
+              ],
+              "correctIndex": 0,
+              "explanation": "Lithuania: Horizontal tricolor of yellow, green, and red.",
+              "flagCode": "LT"
+            },
+            {
+              "id": "flag_33",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Luxembourg",
+                "Netherlands",
+                "France",
+                "Hungary"
+              ],
+              "correctIndex": 0,
+              "explanation": "Luxembourg: Horizontal tricolor of red, white, and light blue.",
+              "flagCode": "LU"
+            },
+            {
+              "id": "flag_34",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Bolivia",
+                "Ghana",
+                "Lithuania",
+                "Cameroon"
+              ],
+              "correctIndex": 0,
+              "explanation": "Bolivia: Horizontal tricolor of red, yellow, and green.",
+              "flagCode": "BO"
+            },
+            {
+              "id": "flag_35",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Thailand",
+                "Costa Rica",
+                "Netherlands",
+                "North Korea"
+              ],
+              "correctIndex": 0,
+              "explanation": "Thailand: Five horizontal stripes with a wide center blue band.",
+              "flagCode": "TH"
+            },
+            {
+              "id": "flag_36",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Costa Rica",
+                "Thailand",
+                "France",
+                "Paraguay"
+              ],
+              "correctIndex": 0,
+              "explanation": "Costa Rica: Five horizontal stripes with a wide center red band.",
+              "flagCode": "CR"
+            },
+            {
+              "id": "flag_37",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Botswana",
+                "Estonia",
+                "Argentina",
+                "Honduras"
+              ],
+              "correctIndex": 0,
+              "explanation": "Botswana: Sky blue bands separated by a white-bordered black stripe.",
+              "flagCode": "BW"
+            },
+            {
+              "id": "flag_38",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Argentina",
+                "Uruguay",
+                "Greece",
+                "El Salvador"
+              ],
+              "correctIndex": 0,
+              "explanation": "Argentina: Light blue and white stripes with a golden sun.",
+              "flagCode": "AR"
+            },
+            {
+              "id": "flag_39",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Greece",
+                "Finland",
+                "Uruguay",
+                "Israel"
+              ],
+              "correctIndex": 0,
+              "explanation": "Greece: Nine blue-and-white stripes with a cross canton.",
+              "flagCode": "GR"
+            },
+            {
+              "id": "flag_40",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Vietnam",
+                "China",
+                "Morocco",
+                "Turkey"
+              ],
+              "correctIndex": 0,
+              "explanation": "Vietnam: A large golden five-pointed star on red.",
+              "flagCode": "VN"
+            }
+          ]
+        },
+        {
+          "name": "Summit",
+          "questions": [
+            {
+              "id": "flag_41",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Turkey",
+                "Tunisia",
+                "Pakistan",
+                "Morocco"
+              ],
+              "correctIndex": 0,
+              "explanation": "Turkey: White crescent and star on a red field.",
+              "flagCode": "TR"
+            },
+            {
+              "id": "flag_42",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Bangladesh",
+                "Japan",
+                "Pakistan",
+                "Nigeria"
+              ],
+              "correctIndex": 0,
+              "explanation": "Bangladesh: A red disc offset slightly toward the hoist on green.",
+              "flagCode": "BD"
+            },
+            {
+              "id": "flag_43",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Palau",
+                "Japan",
+                "Bangladesh",
+                "Sweden"
+              ],
+              "correctIndex": 0,
+              "explanation": "Palau: A golden full moon on a bright blue field.",
+              "flagCode": "PW"
+            },
+            {
+              "id": "flag_44",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "India",
+                "Ireland",
+                "Niger",
+                "Ivory Coast"
+              ],
+              "correctIndex": 0,
+              "explanation": "India: Saffron, white, and green with a blue wheel emblem.",
+              "flagCode": "IN"
+            },
+            {
+              "id": "flag_45",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Czechia",
+                "Philippines",
+                "Cuba",
+                "Poland"
+              ],
+              "correctIndex": 0,
+              "explanation": "Czechia: White and red bands with a blue triangle at the hoist.",
+              "flagCode": "CZ"
+            },
+            {
+              "id": "flag_46",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Chile",
+                "United States",
+                "Texas",
+                "Czechia"
+              ],
+              "correctIndex": 0,
+              "explanation": "Chile: White over red with a blue square and single white star.",
+              "flagCode": "CL"
+            },
+            {
+              "id": "flag_47",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Gambia",
+                "Botswana",
+                "Gabon",
+                "Sierra Leone"
+              ],
+              "correctIndex": 0,
+              "explanation": "Gambia: Red, blue, and green bands separated by white stripes.",
+              "flagCode": "GM"
+            },
+            {
+              "id": "flag_48",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Gabon",
+                "Sierra Leone",
+                "Brazil",
+                "Lithuania"
+              ],
+              "correctIndex": 0,
+              "explanation": "Gabon: Horizontal tricolor of green, yellow, and blue.",
+              "flagCode": "GA"
+            },
+            {
+              "id": "flag_49",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Sierra Leone",
+                "Gabon",
+                "Netherlands",
+                "Estonia"
+              ],
+              "correctIndex": 0,
+              "explanation": "Sierra Leone: Horizontal tricolor of green, white, and blue.",
+              "flagCode": "SL"
+            },
+            {
+              "id": "flag_50",
+              "prompt": "Which country does this flag belong to?",
+              "options": [
+                "Yemen",
+                "Germany",
+                "Egypt",
+                "Iraq"
+              ],
+              "correctIndex": 0,
+              "explanation": "Yemen: Horizontal tricolor of red, white, and black.",
+              "flagCode": "YE"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
