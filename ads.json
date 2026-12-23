@@ -30,7 +30,7 @@
           ]
         },
         "interstitial": {
-          "enabled": true,
+          "enabled": false,
           "placements": [
             "betweenRounds"
           ],
@@ -94,7 +94,7 @@
           ]
         },
         "interstitial": {
-          "enabled": true,
+          "enabled": false,
           "placements": [
             "betweenRounds"
           ],
