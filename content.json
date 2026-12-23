@@ -21,7 +21,93 @@
     "xpPerCorrect": 10,
     "firstPassBonus": 30,
     "dailyBonus": 50,
-    "rewardBonus": 25
+    "rewardBonus": 25,
+    "startingXp": 25,
+    "stageFailurePenalty": 25,
+    "timedBonusXp": 25,
+    "timedBonusHours": 4,
+    "maxBankedBonuses": 6
+  },
+  "rewards": {
+    "chestXp": 35,
+    "retryCost": 15,
+    "shieldCost": 10,
+    "sprintLength": 5,
+    "sprintGoal": 4,
+    "sprintXp": 40,
+    "ranks": [
+      {
+        "title": "Rookie",
+        "xp": 0
+      },
+      {
+        "title": "Challenger",
+        "xp": 150
+      },
+      {
+        "title": "Expert",
+        "xp": 600
+      },
+      {
+        "title": "Champion",
+        "xp": 1500
+      },
+      {
+        "title": "Legend",
+        "xp": 4000
+      }
+    ],
+    "shop": [
+      {
+        "id": "hint",
+        "name": "50:50 hint",
+        "kind": "HINT",
+        "cost": 10,
+        "art": "Target"
+      },
+      {
+        "id": "rocket",
+        "name": "Rocket",
+        "kind": "AVATAR",
+        "cost": 60,
+        "art": "Rocket"
+      },
+      {
+        "id": "crown",
+        "name": "Crown",
+        "kind": "AVATAR",
+        "cost": 100,
+        "art": "Crown"
+      },
+      {
+        "id": "bolt",
+        "name": "Lightning",
+        "kind": "AVATAR",
+        "cost": 80,
+        "art": "Bolt"
+      },
+      {
+        "id": "mint",
+        "name": "Lagoon",
+        "kind": "THEME",
+        "cost": 120,
+        "art": "Mint"
+      },
+      {
+        "id": "berry",
+        "name": "Orchid",
+        "kind": "THEME",
+        "cost": 120,
+        "art": "Berry"
+      },
+      {
+        "id": "amber",
+        "name": "Sunset",
+        "kind": "THEME",
+        "cost": 150,
+        "art": "Amber"
+      }
+    ]
   },
   "categories": [
     {

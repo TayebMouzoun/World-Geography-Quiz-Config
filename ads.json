@@ -15,14 +15,19 @@
             "home",
             "category"
           ],
-          "unitId": ""
+          "unitId": "",
+          "minSeconds": 30
         },
         "native": {
           "enabled": true,
           "placements": [
             "achievements"
           ],
-          "unitId": ""
+          "unitId": "",
+          "minSeconds": 60,
+          "extraPlacements": [
+            "stageList"
+          ]
         },
         "interstitial": {
           "enabled": true,
@@ -37,16 +42,29 @@
             "hint",
             "bonus"
           ],
-          "unitId": ""
+          "unitId": "",
+          "minSeconds": 60,
+          "extraPlacements": [
+            "doubleStage",
+            "chest",
+            "secondChance",
+            "streak"
+          ]
         },
         "appOpen": {
           "enabled": false,
           "placements": [
             "launch"
           ],
-          "unitId": ""
+          "unitId": "",
+          "minSeconds": 1800,
+          "returnSeconds": 180,
+          "extraPlacements": [
+            "reopen"
+          ]
         }
-      }
+      },
+      "fullScreenSeconds": 60
     },
     "rustore": {
       "enabled": true,
@@ -61,14 +79,19 @@
             "home",
             "category"
           ],
-          "unitId": ""
+          "unitId": "",
+          "minSeconds": 30
         },
         "native": {
           "enabled": true,
           "placements": [
             "achievements"
           ],
-          "unitId": ""
+          "unitId": "",
+          "minSeconds": 60,
+          "extraPlacements": [
+            "stageList"
+          ]
         },
         "interstitial": {
           "enabled": true,
@@ -83,16 +106,29 @@
             "hint",
             "bonus"
           ],
-          "unitId": ""
+          "unitId": "",
+          "minSeconds": 60,
+          "extraPlacements": [
+            "doubleStage",
+            "chest",
+            "secondChance",
+            "streak"
+          ]
         },
         "appOpen": {
           "enabled": false,
           "placements": [
             "launch"
           ],
-          "unitId": ""
+          "unitId": "",
+          "minSeconds": 1800,
+          "returnSeconds": 180,
+          "extraPlacements": [
+            "reopen"
+          ]
         }
-      }
+      },
+      "fullScreenSeconds": 60
     }
   }
 }
